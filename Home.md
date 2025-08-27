@@ -30,15 +30,15 @@ MPHC use some simple concepts:
 * Events handler: If a Check returns an error or a message, the event handler notifies the user according the specification
 
 # Base configuration<a name="base_config"></a>
-MPHC use only two text file for the whole configuration with a very simple .ini style files.
+MPHC use only two text file for the whole configuration with a very simple .ini style files.<br>
 The [DEFAULT] section is automatically inherited by the child sections present and every child section can overwrite the option setting it to a different value. See [INI file structure](https://docs.python.org/3/library/configparser.html#supported-ini-file-structure) from python documentation for a complete explanation.
 
 The configuration files are:
 * [[MHPC global configuration]]: MPHC program and Check configuration.
-* [Host configuration](mphc_host_config): Host configuration. Every section represent a Host
+* [[Host configuration]]: Host configuration. Every section represent a Host
 
 # Checks available<a name="checks_available"></a>
-* [icmp](check_icmp): check with ping program the reachability of a host
+* [[Check icmp]]: check with ping program the reachability of a host
 * [http_diff](check_http_diff): check if one or more webpages is changed from last check
 * [http_ok](check_http_ok): check if a webserver reply with status code 200
 * [fs_exists](check_fs_exists): check if a file or directory exists and if not, alert

@@ -4,6 +4,7 @@ Welcome to the MultiPurpose-Host-Checker wiki!
 * [Features](#Features)
 * [MPHC usage concepts](#Logic)
 * [Base configuration](#Base_configuration)
+* [Startup and command line](#command_line)
 * [Checks available](#checks_available)
 * [Event handler](#event_handler)
 * [Installation](#installation)
@@ -41,6 +42,22 @@ The [DEFAULT] section is automatically inherited by the child sections present a
 The configuration files are:
 * [[MHPC global configuration]]: MPHC program and Check configuration.
 * [[Host configuration]]: Host configuration. Every section represent a Host
+
+# Startup and command line<a name="command_line"></a>
+Tipical usage of MPHC is a Cron or Task Scheduler with:<br>
+```/usr/bin/mphc -H /etc/mphc/hosts.conf -c /etc/mphc/mphc.conf```
+
+where the complete command line switch are: 
+```usage: mphc [-h] [-H HOSTS] [-c CONFIG] [-n HOST_CHECK] [-D DEBUG]
+
+options:
+  -h, --help            show this help message and exit
+  -H, --hosts HOSTS     File where load hosts
+  -c, --config CONFIG   Configuration file
+  -n, --host_check HOST_CHECK
+                        Hostname(s) to check. Split them by ','
+  -D, --debug DEBUG     Force development debug, overwritting the configuration value
+```
 
 # Checks available<a name="checks_available"></a>
 * [[Check icmp]]: check with ping program the reachability of a host

@@ -2,8 +2,8 @@ Welcome to the MultiPurpose-Host-Checker wiki!
 
 # Table of Contents
 * [Features](#Features)
-* [MPHC usage concepts](#Logic)
-* [Base configuration](#Base_configuration)
+* [MPHC usage concepts](#Concepts)
+* [Base configuration](#base_config)
 * [Startup and command line](#command_line)
 * [Checks available](#checks_available)
 * [Event handler](#event_handler)

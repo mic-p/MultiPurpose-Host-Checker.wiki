@@ -53,6 +53,7 @@ You can create has many Events handler as you want. They need only to have diffe
 Below are present an example for every different event handler usable.<br>
 Before use _gmail_ event handler, please read [[MPHC gmail]] documentation
 
+## gmail sender<a name="gmail"></a>
 ```[evth_gmail]
 # gmail part. we need only user and pwd
 type = gmail
@@ -61,7 +62,9 @@ email_from = email@email.tld
 email_to = email@email.tld
 path_credentials = /home/user/.config/google/credentials.json
 path_token = /home/user/.config/google/token.json
-
+```
+## smtp sender<a name="smtp"></a>
+```
 [evth_smtp]
 type = smtp
 # smtp part. if empty, the connection will be plain
@@ -73,8 +76,9 @@ smtp_password =
 # email address used for send email into event handler
 address_from = email@email.tld
 address_to = email@email.tld
-
-
+```
+## External Command<a name="external_cmd"></a>
+```
 [evth_cmd]
 # cmd part. execute a cmd when event happends
 type = cmd

@@ -77,3 +77,5 @@ options:
 Installation can be done with:
 * git pull
 * downloading last release
+
+See [[Installation]] for details

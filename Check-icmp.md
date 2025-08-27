@@ -7,3 +7,5 @@
   - interval, default: 1
   - timeout, default 2
 
+- Special configuration:
+  - None

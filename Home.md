@@ -69,9 +69,9 @@ options:
 * [restic_snapshots](check_restic): verify if there is enough restic snapshots in the time period specified
 
 # Event handler<a name="event_handler"></a>
-* [email_gmail](event_gmail): Send email with gmail. MPHC handle correctly OAuth2 protocol. See documentation for more details
-* [email_smtp](event_smtp): Send email via smtp protocol. See the documentations for more details
-* [execute_cmd](event_cmd): Execute a command. See the documentations for more details
+* [Gmail](wiki/MHPC-global-configuration#gmail-sender): Send email with gmail. MPHC handle correctly OAuth2 protocol. See documentation for more details
+* [Smtp](wiki/MHPC-global-configuration#smtp-sender): Send email via smtp protocol. See the documentations for more details
+* [Execute_cmd](wiki/MHPC-global-configuration#external-command): Execute a command. See the documentations for more details
 
 # Installation<a name="installation"></a>
 Installation can be done with:

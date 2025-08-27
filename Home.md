@@ -34,7 +34,7 @@ MPHC use only two text file for the whole configuration with a very simple .ini 
 The [DEFAULT] section is automatically inherited by the child sections present and every child section can overwrite the option setting it to a different value. See [INI file structure](https://docs.python.org/3/library/configparser.html#supported-ini-file-structure) from python documentation for a complete explanation.
 
 The configuration files are:
-* [MHPC gobal configuration](mphc_default_config): MPHC program and Check configuration.
+* [[MHPC global configuration]]: MPHC program and Check configuration.
 * [Host configuration](mphc_host_config): Host configuration. Every section represent a Host
 
 # Checks available<a name="checks_available"></a>

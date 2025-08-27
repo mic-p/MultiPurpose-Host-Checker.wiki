@@ -5,3 +5,5 @@
 - Optional options:
   - use_https, default: True
 
+- Special configuration:
+  - None

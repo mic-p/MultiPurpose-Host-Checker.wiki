@@ -66,4 +66,4 @@ skip_hidden = True
 this host definition tells MPHC apply the _fs_changes_ check to _/home_ path
 
 # Checks documentation
-See [checks documentation](wiki#checks_available) for a better understanding of how to use checks
+See [checks documentation](#checks_available) for a better understanding of how to use checks

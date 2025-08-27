@@ -61,12 +61,12 @@ options:
 
 # Checks available<a name="checks_available"></a>
 * [[Check icmp]]: check with ping program the reachability of a host
-* [http_diff](check_http_diff): check if one or more webpages is changed from last check
-* [http_ok](check_http_ok): check if a webserver reply with status code 200
-* [fs_exists](check_fs_exists): check if a file or directory exists and if not, alert
-* [fs_changes](check_fs_changes): check if someone modify your files
-* [dns_change](check_dns_change): check if DNS record is changed from the last check
-* [restic_snapshots](check_restic): verify if there is enough restic snapshots in the time period specified
+* [[Check http_diff]]: check if one or more webpages is changed from last check
+* [[Check http_ok]]: check if a webserver reply with status code 200
+* [[Check fs_exists]]: check if a file or directory exists and if not, alert
+* [[Check fs_changes]]: check if someone modify your files
+* [[Check dns_change]]: check if DNS record is changed from the last check
+* [[Check restic_snapshots]]: verify if there is enough restic snapshots in the time period specified
 
 # Event handler<a name="event_handler"></a>
 * [Gmail](wiki/MHPC-global-configuration#gmail-sender): Send email with gmail. MPHC handle correctly OAuth2 protocol. See documentation for more details

@@ -29,6 +29,9 @@ MPHC use some simple concepts:
 * Checks: The method to use for verify the Host
 * Events handler: If a Check returns an error or a message, the event handler notifies the user according the specification
 
+You can create has many Host and Events handler as you want. They need only to have different names. No other restriction are presents.<br>
+Checks are hard coded into MPHC, but if you are a developer you can simply add a new one (don't forget to create a Pull request!)
+
 # Base configuration<a name="base_config"></a>
 MPHC use only two text file for the whole configuration with a very simple .ini style files.<br>
 The [DEFAULT] section is automatically inherited by the child sections present and every child section can overwrite the option setting it to a different value. See [INI file structure](https://docs.python.org/3/library/configparser.html#supported-ini-file-structure) from python documentation for a complete explanation.

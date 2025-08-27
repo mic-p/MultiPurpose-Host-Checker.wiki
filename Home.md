@@ -2,6 +2,7 @@ Welcome to the MultiPurpose-Host-Checker wiki!
 
 # Table of Contents
 * [Features](#Features)
+* [MPHC usage concepts](#Logic)
 * [Base configuration](#Base_configuration)
 * [Checks available](#checks_available)
 * [Event handler](#event_handler)
@@ -22,9 +23,19 @@ _MPHC_ programs was developed with a simple rule in mind: **user should take no 
 * Extendible: do you know Python? You can write your checks and event handler in minutes without change the MPHC core
 * Production ready. MPHC is heavy tested for months in production environments to monitor company and internet hosts
 
+# Concepts
+MPHC use some simple concepts:
+* Host: The address to monitor and control with a Check
+* Checks: The method to use for verify the Host
+* Events handler: If a Check returns an error or a message, the event handler notifies the user according the specification
+
 # Base configuration<a name="base_config"></a>
-* [Base configuration](mphc_default_config)
-* [Host configuration](mphc_host_config)
+MPHC use only two text file for the whole configuration with a very simple .ini style files.
+The [DEFAULT] section is automatically inherited by the child sections present and every child section can overwrite the option setting it to a different value. See [INI file structure](https://docs.python.org/3/library/configparser.html#supported-ini-file-structure) from python documentation for a complete explanation.
+
+The configuration files are:
+* [MHPC gobal configuration](mphc_default_config): MPHC program and Check configuration.
+* [Host configuration](mphc_host_config): Host configuration. Every section represent a Host
 
 # Checks available<a name="checks_available"></a>
 * [icmp](check_icmp): check with ping program the reachability of a host
